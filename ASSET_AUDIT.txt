@@ -1,0 +1,7 @@
+KHH v1.3 asset audit
+Original uploaded ZIPs: unchanged. All edits within optimized portfolio copy.
+
+YK hero: source HTML referenced img/214888.mp4, which was absent in archive. Replaced video slot with provided img/cardImage2.webp, avoiding blank hero.
+YK thumbnail: crop of its provided cardImage2.webp (source image, not website screenshot).
+Aquarium thumbnail: crop of provided visual2.png, now converted to WebP (source site visual).
+Dessert Lab: source folder not uploaded; link remains live GitHub Pages. Existing local thumbnail is an illustrative placeholder, not a screenshot.

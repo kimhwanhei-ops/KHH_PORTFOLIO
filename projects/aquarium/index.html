@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>OCEAN AQUARIUM</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <script src="js/jquery-4.0.0.min.js"></script>
+    <script src="js/index.js"></script>
+  </head>
+
+  <body>
+    <!-- header -->
+
+    <header>
+      <h1>
+        <a href="#visual">OCEAN AQUARIUM</a>
+      </h1>
+
+      <ul class="gnb">
+        <li><a href="#con01"></a></li>
+        <li><a href="#con02"></a></li>
+        <li><a href="#con04"></a></li>
+      </ul>
+
+      <div class="header-icon">
+        <a href="#" class="search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </a>
+
+        <a href="#" class="menu-btn">
+          <i class="fa-solid fa-bars"></i>
+        </a>
+      </div>
+
+      <!-- search -->
+
+      <div class="search-panel">
+        <div class="search-inner">
+          <div class="search-box">
+            <input type="text" placeholder="무엇을 찾고 계신가요?" />
+
+            <button>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </div>
+
+          <div class="search-menu">
+            <p>QUICK SEARCH</p>
+
+            <ul>
+              <li><a href="#con01">전시생물</a></li>
+              <li><a href="#">운영시간</a></li>
+              <li><a href="#">이용요금</a></li>
+              <li><a href="#con04">체험프로그램</a></li>
+              <li><a href="#con05">오시는 길</a></li>
+            </ul>
+          </div>
+
+          <a href="#" class="search-close">
+            <i class="fa-solid fa-xmark"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- menu -->
+
+      <div class="menu-panel">
+        <div class="menu-inner">
+          <div>
+            <p>GUIDE</p>
+
+            <a href="#con03">
+              <strong>이용안내</strong>
+              <span>아쿠아리움 이용에 필요한 정보를 확인하세요.</span>
+            </a>
+          </div>
+
+          <div>
+            <p>INFORMATION</p>
+
+            <ul>
+              <li><a href="#con02">전시안내</a></li>
+              <li><a href="#con03">관람정보</a></li>
+              <li><a href="#con04">교육 · 연구</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <p>VISIT</p>
+
+            <ul>
+              <li><a href="#con05">오시는 길</a></li>
+              <li><a href="#">고객센터</a></li>
+              <li><a href="#">공지사항</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- visual -->
+
+    <section id="visual">
+      <div
+        class="visual-slide"
+        style="background-image: url(img/visual1.webp)"
+      ></div>
+
+      <div
+        class="visual-slide"
+        style="background-image: url(img/visual2.webp)"
+      ></div>
+
+      <div
+        class="visual-slide"
+        style="background-image: url(img/visual3.webp)"
+      ></div>
+
+      <a href="#con01" class="visual-btn">
+        지금 만나보세요
+        <i class="fa-solid fa-arrow-right-long"></i>
+      </a>
+
+      <div class="visual-dots">
+        <button class="visual-dot on"></button>
+        <button class="visual-dot"></button>
+        <button class="visual-dot"></button>
+      </div>
+    </section>
+
+    <!-- container -->
+
+    <main id="container">
+      <!-- con01 -->
+
+      <section id="con01" class="motion">
+        <p class="sub">AQUARIUM EXPERIENCE</p>
+
+        <h2>MEET THE OCEAN</h2>
+
+        <p class="desc">바다의 속삭임, 특별한 만남이 시작됩니다.</p>
+
+        <div class="animal-wrap">
+          <a href="#" class="animal whale">
+            <img loading="lazy" decoding="async" src="img/con01img1.webp" alt="고래상어" />
+
+            <div class="animal-text">
+              <h3>고래상어</h3>
+              <p>바다의 온순한 거인</p>
+
+              <span>
+                거대한 몸속에 담긴 신비로운 생태와<br />
+                바다의 경이로움을 만나보세요.
+              </span>
+            </div>
+
+            <i class="fa-solid fa-arrow-right-long"></i>
+          </a>
+
+          <div class="animal-side">
+            <a href="#" class="animal">
+              <img loading="lazy" decoding="async" src="img/con01img2.webp" alt="벨루가" />
+
+              <div class="animal-text">
+                <h3>벨루가</h3>
+                <p>바다의 미소</p>
+
+                <span>
+                  사랑스러운 벨루가와<br />
+                  교감하는 특별한 순간.
+                </span>
+              </div>
+
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </a>
+
+            <a href="#" class="animal">
+              <img loading="lazy" decoding="async" src="img/con01img3.webp" alt="만타가오리" />
+
+              <div class="animal-text">
+                <h3>만타가오리</h3>
+                <p>하늘을 나는 바다 친구</p>
+
+                <span>
+                  우아한 움직임 속에<br />
+                  숨겨진 놀라운 이야기를 만나보세요.
+                </span>
+              </div>
+
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- con02 -->
+
+      <section id="con02" class="motion">
+        <ul>
+          <li>
+            <a href="#">
+              <img loading="lazy" decoding="async" src="img/con02img1.webp" alt="돌고래 광장" />
+
+              <div class="con02-text">
+                <h3>돌고래 광장</h3>
+                <p>더 알아보기</p>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="#">
+              <img loading="lazy" decoding="async" src="img/con02img2.webp" alt="산호초존" />
+
+              <div class="con02-text">
+                <h3>산호초존</h3>
+                <p>더 알아보기</p>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="#">
+              <img loading="lazy" decoding="async" src="img/con02img3.webp" alt="대형 수족관" />
+
+              <div class="con02-text">
+                <h3>대형 수족관</h3>
+                <p>더 알아보기</p>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="#">
+              <img loading="lazy" decoding="async" src="img/con02img4.webp" alt="터치풀" />
+
+              <div class="con02-text">
+                <h3>터치풀</h3>
+                <p>더 알아보기</p>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="#">
+              <img loading="lazy" decoding="async" src="img/con02img5.webp" alt="해양 공연" />
+
+              <div class="con02-text">
+                <h3>해양 공연</h3>
+                <p>더 알아보기</p>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <!-- con03 -->
+
+      <section id="con03" class="motion">
+        <div class="quick">
+          <div class="welcome">
+            <i class="fa-solid fa-otter"></i>
+
+            <p>
+              <strong>WELCOME</strong>
+              아쿠아리움에<br />
+              오신 것을 환영합니다!
+            </p>
+          </div>
+
+          <ul>
+            <li>
+              <a href="#">
+                <span><i class="fa-solid fa-ticket"></i></span>
+                <p>이용안내</p>
+              </a>
+            </li>
+
+            <li>
+              <a href="#">
+                <span><i class="fa-regular fa-clock"></i></span>
+                <p>관람정보</p>
+              </a>
+            </li>
+
+            <li>
+              <a href="#">
+                <span><i class="fa-solid fa-tags"></i></span>
+                <p>할인안내</p>
+              </a>
+            </li>
+
+            <li>
+              <a href="#">
+                <span><i class="fa-regular fa-building"></i></span>
+                <p>시설안내</p>
+              </a>
+            </li>
+
+            <li>
+              <a href="#">
+                <span><i class="fa-solid fa-location-dot"></i></span>
+                <p>오시는 길</p>
+              </a>
+            </li>
+          </ul>
+
+          <a href="#" class="quick-next">
+            <i class="fa-solid fa-angle-right"></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- con04 -->
+
+      <section id="con04" class="motion">
+        <div class="con04-inner">
+          <div class="con04-title">
+            <p class="sub">EDUCATION</p>
+
+            <h2>해양교육체험</h2>
+
+            <p class="desc">
+              보고 배우고 느끼는<br />
+              생생한 바다 체험 프로그램입니다.
+            </p>
+
+            <a href="#" class="more">
+              프로그램 보기
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </a>
+          </div>
+
+          <div class="education-list">
+            <a href="#" class="education-card">
+              <div class="photo">
+                <img loading="lazy" decoding="async" src="img/con04img1.webp" alt="청소년 해양교육" />
+              </div>
+
+              <div class="education-text">
+                <div>
+                  <h3>청소년 해양교육</h3>
+                  <p>미래를 위한 바다, 함께 배워요.</p>
+                </div>
+
+                <i class="fa-solid fa-angle-right"></i>
+              </div>
+            </a>
+
+            <a href="#" class="education-card">
+              <div class="photo">
+                <img loading="lazy" decoding="async" src="img/con04img2.webp" alt="해양조사연구" />
+              </div>
+
+              <div class="education-text">
+                <div>
+                  <h3>해양조사연구</h3>
+                  <p>더 나은 바다를 만드는 아쿠아리움의 노력.</p>
+                </div>
+
+                <i class="fa-solid fa-angle-right"></i>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- con05 -->
+
+      <section id="con05" class="motion">
+        <div class="con05-inner">
+          <div class="map-area">
+            <div class="photo">
+              <img loading="lazy" decoding="async" src="img/con05img1.webp" alt="아쿠아리움 시설 안내 지도" />
+            </div>
+
+            <a href="#" class="map-point point01">
+              <span>터널 수조관</span>
+            </a>
+
+            <a href="#" class="map-point point02">
+              <span>대형 수조관</span>
+            </a>
+
+            <a href="#" class="map-point point03">
+              <span>해양 공연장</span>
+            </a>
+
+            <a href="#" class="map-point point04">
+              <span>교육센터</span>
+            </a>
+
+            <a href="#" class="map-point point05">
+              <span>기념품샵</span>
+            </a>
+          </div>
+
+          <div class="info-area">
+            <p class="sub">INFORMATION</p>
+
+            <h2>아쿠아리움 이용안내</h2>
+
+            <p class="desc">
+              지도와 안내를 확인하고<br />
+              더욱 편리한 관람을 시작해보세요.
+            </p>
+
+            <ul>
+              <li>
+                <a href="#">
+                  <div class="thumb">
+                    <img loading="lazy" decoding="async" src="img/con05img2.webp" alt="관람 동선" />
+                  </div>
+
+                  <div class="info-text">
+                    <h3>관람 동선 보기</h3>
+                    <p>추천 코스로 더 알차게 관람하세요.</p>
+                  </div>
+
+                  <i class="fa-solid fa-angle-right"></i>
+                </a>
+              </li>
+
+              <li>
+                <a href="#">
+                  <div class="thumb">
+                    <img loading="lazy" decoding="async" src="img/con05img3.webp" alt="편의시설" />
+                  </div>
+
+                  <div class="info-text">
+                    <h3>편의시설 안내</h3>
+                    <p>식음, 카페, 휴게공간을 확인하세요.</p>
+                  </div>
+
+                  <i class="fa-solid fa-angle-right"></i>
+                </a>
+              </li>
+
+              <li>
+                <a href="#">
+                  <div class="thumb">
+                    <img loading="lazy" decoding="async" src="img/con05img4.webp" alt="주차 및 교통" />
+                  </div>
+
+                  <div class="info-text">
+                    <h3>주차 및 교통안내</h3>
+                    <p>대중교통 및 주차 정보를 확인하세요.</p>
+                  </div>
+
+                  <i class="fa-solid fa-angle-right"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- banner -->
+
+      <section id="banner" class="motion">
+        <a href="#">
+          <div class="banner-photo">
+            <img loading="lazy" decoding="async" src="img/banner.webp" alt="블루세상 특별전시" />
+          </div>
+
+          <div class="banner-text">
+            <p>SPECIAL EXHIBITION</p>
+
+            <h2>블루세상을 실시간으로 즐겨보세요.</h2>
+
+            <span> 지금 이 순간에도, 바다는 살아 숨쉬고 있습니다. </span>
+
+            <div class="banner-more">
+              실시간 영상 보기
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </div>
+          </div>
+        </a>
+      </section>
+
+      <!-- con06 -->
+
+      <section id="con06" class="motion">
+        <div class="con06-inner">
+          <div class="con06-title">
+            <p class="sub">SNS GALLERY</p>
+
+            <h2>
+              아쿠아리움의<br />
+              특별한 순간들
+            </h2>
+
+            <p class="desc">
+              방문객들의 많은 사랑을 담은 이야기를<br />
+              지금 확인해보세요.
+            </p>
+
+            <a href="#" class="instagram">
+              <i class="fa-brands fa-instagram"></i>
+              INSTAGRAM
+            </a>
+          </div>
+
+          <div class="sns-list">
+            <a href="#" class="sns-card">
+              <div class="photo">
+                <img loading="lazy" decoding="async" src="img/con06img1.webp" alt="벨루가와 교감하는 관람객" />
+              </div>
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" class="sns-card">
+              <div class="photo">
+                <img loading="lazy" decoding="async" src="img/con06img2.webp" alt="해파리 수조" />
+              </div>
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" class="sns-card">
+              <div class="photo">
+                <img loading="lazy" decoding="async" src="img/con06img3.webp" alt="바다거북" />
+              </div>
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" class="sns-card">
+              <div class="photo">
+                <img loading="lazy" decoding="async" src="img/con06img4.webp" alt="아쿠아리움 터널" />
+              </div>
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" class="sns-card">
+              <div class="photo">
+                <img loading="lazy" decoding="async" src="img/con06img5.webp" alt="흰동가리" />
+              </div>
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" class="sns-card">
+              <div class="photo">
+                <img loading="lazy" decoding="async" src="img/con06img6.webp" alt="돌고래" />
+              </div>
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer -->
+
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-top">
+          <h2>
+            <a href="#visual">OCEAN AQUARIUM</a>
+          </h2>
+
+          <ul>
+            <li><a href="#con01">아쿠아리움 소개</a></li>
+            <li><a href="#con03">이용안내</a></li>
+            <li><a href="#con02">관람정보</a></li>
+            <li><a href="#con04">교육 · 연구</a></li>
+            <li><a href="#banner">특별전시</a></li>
+            <li><a href="#">고객센터</a></li>
+          </ul>
+
+          <div class="footer-sns">
+            <a href="#">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+
+            <a href="#">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div>
+            <p>푸른바다 아쿠아리움</p>
+
+            <p>부산광역시 바다구 푸른센터로 300 아쿠아리움</p>
+
+            <p>
+              TEL. 051-123-4567 &nbsp;&nbsp; | &nbsp;&nbsp; 관람시간 09:00 -
+              20:00
+            </p>
+          </div>
+
+          <p class="copyright">
+            COPYRIGHT © OCEAN AQUARIUM. ALL RIGHTS RESERVED.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- back -->
+
+    <a href="../../index.html#works" class="back-works"> ← KHH PORTFOLIO </a>
+
+    <!-- top -->
+
+    <a href="#" class="top-btn">
+      <i class="fa-solid fa-angle-up"></i>
+      <span>TOP</span>
+    </a>
+  </body>
+</html>

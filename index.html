@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#0f1112" name="theme-color"/>
+<meta content="KHH Portfolio — 차콜 콘크리트 벽과 실제 먼지·균열 연출이 살아 있는 풀스크린 포트폴리오." name="description"/>
+<title>KHH | Portfolio</title>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="app.js"></script>
+<script defer="" src="impact.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#about">본문으로 이동</a>
+<div aria-hidden="true" class="wall-bg"></div>
+<canvas aria-hidden="true" id="ambientDust"></canvas>
+<div aria-hidden="true" id="scrollProgress" role="presentation"></div>
+<header class="site-header">
+<a class="brand" href="#hero">KHH <span>PORTFOLIO</span></a>
+<nav class="site-nav">
+<a href="#about">ABOUT</a>
+<a href="#capabilities">CAPABILITIES</a>
+<a href="#works">WORKS</a>
+<a href="#small-projects">SMALL PROJECTS</a>
+<a href="#contact">CONTACT</a>
+</nav>
+<button aria-expanded="false" aria-label="메뉴 열기" class="nav-toggle" type="button">MENU</button>
+</header>
+<main>
+<section class="hero panel" id="hero">
+<canvas aria-hidden="true" id="impactCanvas"></canvas>
+<div aria-hidden="true" class="impact-flare"></div>
+<div class="container hero-grid">
+<div class="hero-copy reveal">
+<div class="eyebrow"><span>01 / INTRODUCTION</span><i></i><span>DESIGN · DEVELOPMENT</span></div>
+<p class="overline">CREATIVE FRONT-END PORTFOLIO / KHH</p>
+<h1>익숙한 것을<br/>새롭게 해석하고<br/><em>아이디어를 경험으로</em><br/><em>만듭니다.</em></h1>
+<p class="hero-lead">차콜 콘크리트의 거친 질감 위에 구조, 인터랙션, 감각을 쌓아 기억에 남는 웹 경험을 만듭니다.</p>
+<div class="hero-actions">
+<a class="btn btn-outline" href="#works">작업물 보기 ↗</a>
+<button class="btn btn-ghost" id="replayImpact" type="button">벽 깨짐 다시 보기 ↺</button>
+</div>
+</div>
+<div class="hero-side reveal">
+<div class="photo-card">
+<span class="mini">PROFILE / PHOTO</span>
+<div class="photo-placeholder"><span></span></div>
+<p>증명사진 배치 예정 영역</p>
+</div>
+<div class="tools-card">
+<div class="tools-head"><span class="mini">SELECTED TOOLS</span><span>10</span></div>
+<div class="tool-grid" aria-label="사용 가능한 프로그램과 개발 도구">
+  <div class="tool-tile" title="jQuery" aria-label="jQuery"><img src="assets/tool-icons/jquery.svg" alt="" width="64" height="64" loading="eager" decoding="async"><span class="tool-name" aria-hidden="true">jQuery</span></div>
+  <div class="tool-tile" title="JavaScript" aria-label="JavaScript"><img src="assets/tool-icons/javascript.svg" alt="" width="64" height="64" loading="eager" decoding="async"><span class="tool-name" aria-hidden="true">JavaScript</span></div>
+  <div class="tool-tile" title="Photoshop" aria-label="Photoshop"><img src="assets/tool-icons/photoshop.svg" alt="" width="64" height="64" loading="eager" decoding="async"><span class="tool-name" aria-hidden="true">Photoshop</span></div>
+  <div class="tool-tile" title="GitHub" aria-label="GitHub"><img src="assets/tool-icons/github.svg" alt="" width="64" height="64" loading="eager" decoding="async"><span class="tool-name" aria-hidden="true">GitHub</span></div>
+  <div class="tool-tile" title="Figma" aria-label="Figma"><img src="assets/tool-icons/figma.svg" alt="" width="64" height="64" loading="eager" decoding="async"><span class="tool-name" aria-hidden="true">Figma</span></div>
+  <div class="tool-tile" title="Illustrator" aria-label="Illustrator"><img src="assets/tool-icons/illustrator.svg" alt="" width="64" height="64" loading="eager" decoding="async"><span class="tool-name" aria-hidden="true">Illustrator</span></div>
+  <div class="tool-tile" title="HTML / CSS" aria-label="HTML / CSS"><img src="assets/tool-icons/htmlcss.svg" alt="" width="64" height="64" loading="eager" decoding="async"><span class="tool-name" aria-hidden="true">HTML / CSS</span></div>
+  <div class="tool-tile" title="Premiere Pro" aria-label="Premiere Pro"><img src="assets/tool-icons/premiere.svg" alt="" width="64" height="64" loading="eager" decoding="async"><span class="tool-name" aria-hidden="true">Premiere Pro</span></div>
+  <div class="tool-tile" title="After Effects" aria-label="After Effects"><img src="assets/tool-icons/aftereffects.svg" alt="" width="64" height="64" loading="eager" decoding="async"><span class="tool-name" aria-hidden="true">After Effects</span></div>
+  <div class="tool-tile" title="React" aria-label="React"><img src="assets/tool-icons/react.svg" alt="" width="64" height="64" loading="eager" decoding="async"><span class="tool-name" aria-hidden="true">React</span></div>
+</div>
+</div>
+</div>
+<div class="hero-scroll reveal"><span>SCROLL TO EXPLORE</span><i></i><span>01 — 06</span></div>
+</div>
+</section>
+<section class="panel" id="about">
+<div class="container">
+<div class="eyebrow reveal"><span>02 / ABOUT</span><i></i><span>REINTERPRET · BUILD · REFINE</span></div>
+<div class="about-head reveal">
+<div>
+<h2>나를 설명하는<br/>세 가지 키워드<span class="dot">.</span></h2>
+<p class="section-intro">정형화된 답보다 새로운 관점을, 아이디어보다 실제 구현을 중요하게 생각합니다.</p>
+</div>
+<div class="intro-card">
+<span class="mini">INTRODUCE MYSELF</span>
+<strong>내 소개</strong>
+<p>기획부터 퍼블리싱, 인터랙션 설계와 디테일 조정까지 화면을 완성하는 전 과정을 직접 다룹니다.</p>
+</div>
+</div>
+<div class="keyword-grid">
+<article class="keyword reveal"><span>01 / REINTERPRET</span><h3>재해석</h3><p>익숙한 구조를 다시 읽고, 더 인상적인 흐름으로 재구성합니다.</p></article>
+<article class="keyword reveal"><span>02 / BUILD</span><h3>구현</h3><p>아이디어를 실제 동작하는 경험으로 연결해 화면 안에서 살아 움직이게 만듭니다.</p></article>
+<article class="keyword reveal"><span>03 / REFINE</span><h3>디테일</h3><p>작은 인터랙션과 간격, 텍스트 리듬까지 손봐 완성도를 끌어올립니다.</p></article>
+</div>
+</div>
+</section>
+<section class="panel" id="capabilities">
+<div class="container cap-layout">
+<div class="cap-copy reveal">
+<div class="eyebrow"><span>03 / CAPABILITIES</span><i></i><span>WHAT I CAN BUILD</span></div>
+<h2>내가 할 수 있는 것은<br/><span class="muted">결과물로 설명됩니다.</span></h2>
+<p class="section-intro">툴 자체보다 이 도구들로 어떤 구조를 만들고, 어떤 반응을 구현할 수 있는지 보여드립니다.</p>
+<div class="skills-list">
+<div><b>DESIGN</b><p>정보 구조 · UI/UX 설계 · 반응형 시안</p></div>
+<div><b>WEB</b><p>HTML · CSS · JavaScript · 퍼블리싱</p></div>
+<div><b>INTERACTION</b><p>스크롤 연출 · hover · modal · 상태 전환</p></div>
+<div><b>TOOLS</b><p>Figma · VS Code · Git / GitHub</p></div>
+</div>
+</div>
+<div class="demo-card reveal">
+<div class="demo-top"><span><i class="online"></i> LIVE INTERACTION DEMO</span><span>03 STATES</span></div>
+<div class="demo-preview" data-state="hover" id="demoPreview">
+<div class="browser-bar"><i></i><i></i><i></i><span>khh / interaction demo</span></div>
+<div class="demo-content">
+<div class="demo-box">
+<span class="mini">01 / STATE</span>
+<strong id="demoLabel">HOVER</strong>
+<p id="demoText">마우스를 올리면 강약이 생기고, 정보가 선명하게 드러납니다.</p>
+<button id="demoAction" type="button">EXPLORE ↗</button>
+</div>
+<div class="demo-lines"><span></span><span></span><span></span><span></span></div>
+</div>
+</div>
+<div class="demo-controls">
+<button class="is-active" data-demo="hover" type="button">01 HOVER</button>
+<button data-demo="scroll" type="button">02 SCROLL</button>
+<button data-demo="modal" type="button">03 MODAL</button>
+</div>
+</div>
+</div>
+</section>
+<section class="panel" id="works">
+<div class="container">
+<div class="eyebrow reveal"><span>04 / FEATURED WORKS</span><i></i><span>03 SELECTED PROJECTS</span></div>
+<div class="section-head reveal">
+<h2>대표 작업물<span class="dot">.</span></h2>
+<p class="section-intro">실제 작업한 홈페이지를 중심으로 구성했습니다. 썸네일은 각 작업물의 메인 비주얼을 기준으로 정리했습니다.</p>
+</div>
+<div class="works-list">
+<article class="work-card reveal">
+<a class="work-visual" href="https://qeasad99.github.io/dessertlab/dessert-subpage/index.html" rel="noopener noreferrer" target="_blank"><img alt="Dessert Lab 개인 서브페이지를 설명하는 대체 이미지" loading="lazy" src="assets/dessertlab-thumb.jpg"/><span aria-hidden="true" class="work-live-frame"><iframe data-src="https://qeasad99.github.io/dessertlab/dessert-subpage/index.html" loading="lazy" referrerpolicy="no-referrer" tabindex="-1" title="Dessert Lab 실시간 페이지 미리보기"></iframe></span><span class="caption">DESSERT LAB / LIVE SITE PREVIEW</span></a>
+<div class="work-copy"><span class="work-eyebrow">01 / TEAM PROJECT · PERSONAL SUBPAGE</span><h3>DESSERT LAB</h3><p class="ko-title">디저트랩 개인 서브페이지</p><p>세계 디저트 콘텐츠, 카드 컬렉션, 국가 선택형 여행 구성, 이미지 슬라이더까지 개인 담당 서브페이지에 담았습니다.</p><div class="work-tags"><span>SUBPAGE</span><span>UI INTERACTION</span><span>CONTENT DESIGN</span></div><a class="work-link" href="https://qeasad99.github.io/dessertlab/dessert-subpage/index.html" rel="noopener noreferrer" target="_blank">개인 서브페이지 보기 ↗</a></div>
+</article>
+<article class="work-card work-card--reverse reveal">
+<a class="work-visual" href="projects/yk/index.html" rel="noopener noreferrer" target="_blank"><img alt="YK 프로젝트 제공 원본 건축 비주얼" loading="lazy" src="assets/yk-thumb.webp"/><span class="caption">YK / SOURCE VISUAL (VIDEO NOT INCLUDED)</span></a>
+<div class="work-copy"><span class="work-eyebrow">02 / FEATURED WORK</span><h3>LAW FIRM YK</h3><p class="ko-title">법무법인 YK</p><p>법률 서비스의 신뢰감을 중심으로 정보 구조와 비주얼 흐름을 정리한 홈페이지 작업물입니다. 업로드한 원본 프로젝트를 포트폴리오에 통합했습니다.</p><div class="work-tags"><span>WEB PROJECT</span><span>INFORMATION ARCHITECTURE</span></div><a class="work-link" href="projects/yk/index.html" rel="noopener noreferrer" target="_blank">프로젝트 열기 ↗</a></div>
+</article>
+<article class="work-card reveal">
+<a class="work-visual" href="projects/aquarium/index.html" rel="noopener noreferrer" target="_blank"><img alt="아쿠아리움 프로젝트의 실제 WONDER 메인 비주얼" loading="lazy" src="assets/aquarium-thumb.webp"/><span class="caption">AQUARIUM / ORIGINAL HERO VISUAL</span></a>
+<div class="work-copy"><span class="work-eyebrow">03 / FEATURED WORK</span><h3>AQUARIUM</h3><p class="ko-title">아쿠아리움</p><p>바다 생물과 체험형 콘텐츠를 시원한 비주얼과 함께 구성한 홈페이지입니다. 실제 업로드한 원본 프로젝트를 포트폴리오 안에 연결했습니다.</p><div class="work-tags"><span>WEB PROJECT</span><span>VISUAL STORYTELLING</span></div><a class="work-link" href="projects/aquarium/index.html" rel="noopener noreferrer" target="_blank">프로젝트 열기 ↗</a></div>
+</article>
+</div>
+</div>
+</section>
+<section class="panel small-projects" id="small-projects">
+<div class="container">
+<div class="eyebrow reveal"><span>05 / SMALL PROJECTS</span><i></i><span>02 PERSONAL GAME PROJECTS</span></div>
+<div class="section-head reveal">
+<h2>SMALL PROJECTS<span class="dot">.</span></h2>
+<p class="section-intro">게임의 규칙을 화면으로, 아이디어를 플레이 경험으로. 개인적으로 설계하고 제작 중인 게임 프로젝트입니다.</p>
+</div>
+<div class="sp-list">
+<details class="sp-item reveal">
+<summary>
+<span class="sp-order">01</span>
+<span class="sp-thumb"><img alt="스플렌더 프로젝트 썸네일" src="assets/splendor-preview.svg"/></span>
+<span class="sp-copy"><span class="sp-meta">STRATEGY BOARD GAME / PERSONAL PROJECT</span><strong>SPLENDOR KINGDOM</strong><span class="sp-desc">보석과 카드, 턴의 흐름을 플레이 경험으로 재구성한 멀티플레이 전략 게임.</span></span>
+<a aria-label="SPLENDOR KINGDOM 게임 접속" class="sp-launch sp-arrow" href="https://kingdom-3d.onrender.com/" rel="noopener noreferrer" target="_blank">실제 게임 접속<span aria-hidden="true">↗</span></a>
+</summary>
+<div class="sp-detail"><p>스플렌더를 바탕으로 보석 선택, 카드 구매, 플레이어 상태와 턴 진행을 시각화하는 웹 게임 프로젝트입니다. 멀티플레이 화면 구성과 3D 아바타 시스템을 함께 개발·개선하고 있습니다.</p></div>
+</details>
+<details class="sp-item reveal">
+<summary>
+<span class="sp-order">02</span>
+<span class="sp-thumb"><img alt="홀덤 프로젝트 썸네일" src="assets/holdem-preview.svg"/></span>
+<span class="sp-copy"><span class="sp-meta">TEXAS HOLD'EM / PERSONAL PROJECT</span><strong>THE LAST HAND</strong><span class="sp-desc">카드 한 장의 긴장감과 베팅의 선택을 입체적인 테이블에 담은 홀덤 게임.</span></span>
+<a aria-label="THE LAST HAND 게임 접속" class="sp-launch sp-arrow" href="https://the-last-hand-ryhn.onrender.com/" rel="noopener noreferrer" target="_blank">실제 게임 접속<span aria-hidden="true">↗</span></a>
+</summary>
+<div class="sp-detail"><p>2–10인 노리밋 텍사스 홀덤을 중심으로 대회·데이 모드, AI 연습, 1·3인칭 테이블 시점과 카드·칩 인터랙션을 구현하고 개선 중인 프로젝트입니다.</p></div>
+</details>
+</div>
+</div>
+</section>
+<section class="panel" id="contact">
+<div class="container">
+<div class="eyebrow reveal"><span>06 / CONTACT</span><i></i><span>LET'S TALK</span></div>
+<div class="section-head reveal">
+<h2><span class="contact-line">연락주신다면 빠르게 응하겠습니다</span><span class="contact-line">언제든 편하게 연락해주세요<span class="dot">.</span></span></h2>
+<p class="section-intro">프로젝트, 협업 또는 간단한 제안까지. 다양한 이야기를 기다립니다.</p>
+</div>
+<div class="contact-list reveal">
+<div><span>EMAIL</span><strong>이메일 주소 입력 예정</strong><small>EDIT BEFORE PUBLISHING</small></div>
+<div><span>GITHUB</span><a href="https://github.com/kimhwanhei-ops" rel="noopener noreferrer" target="_blank">github.com/kimhwanhei-ops ↗</a></div>
+<div><span>LINK</span><strong>포트폴리오 도메인 연결 예정</strong></div>
+</div>
+<div class="page-footer"><span>© KHH / 2026</span><span>DESIGN · CODE · INTERACTION</span><a href="#hero">BACK TO TOP ↑</a></div>
+</div>
+</section>
+</main>
+<div aria-labelledby="demo-modal-title" aria-modal="true" class="demo-modal" hidden="" id="demoModal" role="dialog">
+<div class="demo-modal-card">
+<button aria-label="모달 닫기" id="closeDemoModal" type="button">×</button>
+<span class="mini">INTERACTIVE STATE / 03</span>
+<h3 id="demo-modal-title">MODAL EXPERIENCE</h3>
+<p>화면 위에 새 정보를 겹쳐 보여주는 상태 전환 예시입니다. 이 모달은 실제로 열고 닫을 수 있습니다.</p>
+<button id="modalConfirm" type="button">CLOSE ↗</button>
+</div>
+</div>
+<button aria-label="페이지 최상단으로 이동" class="back-to-top" id="backToTop" title="맨 위로 이동" type="button"><span aria-hidden="true" class="back-to-top-icon">↑</span><span aria-hidden="true" class="back-to-top-label">TOP</span></button></body>
+</html>
