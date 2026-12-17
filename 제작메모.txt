@@ -1,0 +1,16 @@
+KHH 포트폴리오 통합본 v1.2
+
+적용 내용
+- 대표 작업물 3개 반영: Dessert Lab / 법무법인 YK / 아쿠아리움
+- Small Projects 2개 유지: Splendor Kingdom / The Last Hand
+- 연락 섹션 멘트 변경:
+  연락주신다면 빠르게 응하겠습니다
+  언제든 편하게 연락해주세요.
+- 차콜 콘크리트 배경 적용
+- SVG 장식 위주가 아닌 Canvas 기반 먼지/균열/벽 깨짐 연출 적용
+
+프로젝트 연결 방식
+- YK: projects/yk/ 에 실제 업로드 원본 통합
+- 아쿠아리움: projects/aquarium/ 에 실제 업로드 원본 통합
+- Dessert Lab: 원본 폴더가 업로드되지 않아 공개 라이브 주소로 연결
+  (projects/dessertlab/index.html은 라이브 페이지로 리다이렉트)

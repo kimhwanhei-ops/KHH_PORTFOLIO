@@ -1,0 +1,18 @@
+KHH PORTFOLIO v1.5 — GitHub Desktop 업로드 순서
+
+연결할 GitHub 계정: kimhwanhei-ops
+
+① 이 ZIP을 원하는 폴더에 압축 해제합니다. index.html이 파일 목록의 첫 계층에 있어야 합니다.
+② GitHub Desktop을 열고 File → Add local repository를 선택합니다.
+③ Choose... 에서 압축 해제한 폴더를 선택합니다. “This directory does not appear to be a Git repository”가 보이면 Create a repository here를 누릅니다.
+④ Repository name은 KHH-PORTFOLIO 등 원하는 명칭으로 지정합니다. Create repository 후 Publish repository를 클릭합니다.
+⑤ 친구와 사이트를 공유하려면 Keep this code private 옵션을 해제하여 Public 저장소로 만듭니다.
+⑥ GitHub 사이트에서 저장소 → Settings → Pages → Deploy from a branch → main → /(root) → Save로 설정합니다.
+⑦ 배포된 홈페이지 주소는 설정된 저장소 이름에 따라 달라집니다. Settings → Pages에서 확인하세요.
+
+참고
+- 이미 포트폴리오용 저장소가 존재한다면 그 저장소 폴더에 이 파일들을 복사하고 Commit → Push origin을 진행하세요. 다른 프로젝트를 덮어쓰지 마세요.
+- GitHub 페이지에는 로그인 토큰을 업로드하지 마세요.
+- Dessert Lab 개인 서브페이지는 기존 qeasad99.github.io 링크를 사용합니다. 팀 원본은 수정하지 않았습니다.
+- 계정 URL: https://github.com/kimhwanhei-ops
+- GitHub와 직접 연동된 계정 권한이 제공되지 않았으므로 이 ZIP 자체는 원격 GitHub에 업로드된 상태가 아닙니다.
